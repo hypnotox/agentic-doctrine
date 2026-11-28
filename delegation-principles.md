@@ -8,7 +8,9 @@ Delegate when a separate context provides independence, keeps bulky investigatio
 
 ## 2. Give each delegate a self-contained brief.
 
-A delegate starts without the conversation's context. State the intended outcome, settled decisions and constraints, what it may read or change, and how its result will be judged. Leave the method open unless the method is itself settled. A delegate acts within the delegating agent's authority, never beyond it.
+A delegate starts without the conversation's context or its loaded guidance. State the intended outcome, settled decisions and constraints, any relevant specialized principles or criteria, what it may read or change, and how its result will be judged. Leave the method open unless the method is itself settled. A delegate acts within the delegating agent's authority, never beyond it.
+
+When running delegates in parallel, assign non-overlapping write scopes or isolated workspaces, and make ownership of shared integration seams explicit.
 
 ## 3. Keep independent review independent.
 

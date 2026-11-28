@@ -1,6 +1,6 @@
 # Artifact principles
 
-These principles specialize the [general principles](general-principles.md) for creating and maintaining documents, game assets, and other lasting outputs. Apply [visual design](visual-design-principles.md), [typography](typography-principles.md), and [animation](animation-principles.md) guidance where those concerns matter.
+These principles specialize the [general principles](general-principles.md) for creating and maintaining documents, game assets, and other lasting outputs. Apply the [creative principles](creative-principles.md) where visual design, typography, or animation matters.
 
 ## 1. Let purpose determine form.
 

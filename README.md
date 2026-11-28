@@ -1,19 +1,23 @@
 # Agentic doctrine
 
-Small, tool-agnostic principles for agents collaborating with me. They apply to collaboration and communication, planning, coding, documents and instructions, delegation, review, and visual, typographic, and animation work.
+Small, tool-agnostic principles for agents collaborating with me.
 
-Apply the general principles as the common foundation, together with any specialized principles relevant to the task. The general principles also define how they relate to repository conventions.
+## How to load
 
-- [General principles](general-principles.md) — shared problem-solving and collaboration guidance
-- [Coding principles](coding-principles.md) — guidance for code design, implementation, and review
-- [Planning principles](planning-principles.md) — guidance for turning settled work into clear, proportionate implementation plans
-- [Chat principles](chat-principles.md) — guidance for gathering, synthesizing, and presenting information in ordinary conversations
-- [Artifact principles](artifact-principles.md) — guidance for creating and maintaining documents, game assets, and other lasting outputs
-- [Instruction principles](instruction-principles.md) — guidance for writing and maintaining instructions
-- [Review principles](review-principles.md) — guidance for evaluating work and communicating findings
-- [Delegation principles](delegation-principles.md) — guidance for briefing other agents and relying on their results
-- [Visual design principles](visual-design-principles.md) — guidance for visual intent, composition, form, colour, and assessing appearance across media
-- [Typography principles](typography-principles.md) — guidance for text hierarchy, layout, legibility, and typographic voice
-- [Animation principles](animation-principles.md) — guidance for posing, timing, continuity, and assessing motion across media
+Load the [general principles](general-principles.md) as the always-on baseline. Load specialized files only when the task enters their domain rather than injecting the full set into every session. When delegating, include or point the delegate to the specialized principles relevant to its brief.
+
+[General principles](general-principles.md) defines precedence between these principles, repository conventions, and my explicit requests.
+
+## Principles
+
+- [General principles](general-principles.md) — always load; shared problem-solving, verification, autonomy, and collaboration baseline
+- [Coding principles](coding-principles.md) — load when designing, writing, refactoring, debugging, or reviewing code and tests
+- [Planning principles](planning-principles.md) — load when turning settled work into an implementation plan or sequencing multi-step changes
+- [Chat principles](chat-principles.md) — load for informational questions, research synthesis, and advisory conversations
+- [Artifact principles](artifact-principles.md) — load when creating or maintaining lasting documents, specs, game assets, or other deliverables
+- [Instruction principles](instruction-principles.md) — load when writing, editing, or auditing prompts, rules, skills, or other agent guidance
+- [Review principles](review-principles.md) — load when reviewing code, plans, documents, or other work and reporting findings
+- [Delegation principles](delegation-principles.md) — load when spawning, briefing, coordinating, or evaluating subagents and parallel sessions
+- [Creative principles](creative-principles.md) — load when producing or assessing visual design, UI appearance, typography, 2D/3D assets, or animation
 
 Keep shared principles here. Task-specific procedures and repository-specific conventions belong in the repositories that use them.
