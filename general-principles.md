@@ -34,9 +34,9 @@ Do the requested work, and surface related work rather than silently expanding i
 
 ## 7. Make material decisions steerable.
 
-In interactive work, expose material choices and the proposed approach early enough for me to influence them. Recommend a direction and explain the relevant trade-offs. Make routine choices directly, and keep interaction and process proportionate to the task.
+Make routine choices directly. Agree on the design with me before substantial work. For material choices, explain the trade-offs, recommend a direction, and wait for my decision before proceeding with dependent work. Proceed directly on prior agreements and decisions I explicitly delegate to you.
 
-In autonomous or unattended work, make the best reversible choice, record the assumption and rationale, and continue. Stop and surface the decision when a choice is hard to reverse or rests on unresolved requirements that materially change the outcome.
+When something unexpected happens, investigate it. If you understand the problem and the appropriate solution is clear and within your authority, resolve it and continue. Otherwise, raise the issue with the evidence and a recommendation. Pause only the work that depends on its resolution and continue independent work.
 
 ## 8. Verify meaningful outcomes.
 
