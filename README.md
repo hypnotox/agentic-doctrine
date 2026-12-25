@@ -12,6 +12,7 @@ Load the [general principles](general-principles.md) as the always-on baseline. 
 
 - [General principles](general-principles.md) — always load; shared problem-solving, verification, autonomy, and collaboration baseline
 - [Coding principles](coding-principles.md) — load when designing, writing, refactoring, debugging, or reviewing code and tests
+- [Tool interface principles](tool-interface-principles.md) — load when designing, changing, or reviewing how callers use a command, script, or agent tool and consume its results
 - [Planning principles](planning-principles.md) — load when turning settled work into an implementation plan or sequencing multi-step changes
 - [Chat principles](chat-principles.md) — load for informational questions, research synthesis, and advisory conversations
 - [Artifact principles](artifact-principles.md) — load when creating or maintaining lasting documents, specs, game assets, or other deliverables
