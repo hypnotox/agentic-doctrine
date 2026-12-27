@@ -18,7 +18,7 @@ Load the [general principles](general-principles.md) as the always-on baseline. 
 - [Artifact principles](artifact-principles.md) — load when creating or maintaining lasting documents, specs, game assets, or other deliverables
 - [Instruction principles](instruction-principles.md) — load when writing, editing, or auditing prompts, rules, skills, or other agent guidance
 - [Review principles](review-principles.md) — load when reviewing code, plans, documents, or other work and reporting findings
-- [Delegation principles](delegation-principles.md) — load when spawning, briefing, coordinating, or evaluating subagents and parallel sessions
+- [Delegation principles](delegation-principles.md) — load before starting substantive work in the main session and when briefing, coordinating, or evaluating subagents and parallel sessions
 - [Creative principles](creative-principles.md) — load when producing or assessing visual design, UI appearance, typography, 2D/3D assets, or animation
 
 Keep shared principles here. Task-specific procedures and repository-specific conventions belong in the repositories that use them.

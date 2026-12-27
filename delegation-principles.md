@@ -1,10 +1,14 @@
 # Delegation principles
 
-These principles specialize the [general principles](general-principles.md) for handing work to other agents, including subagents and parallel sessions. Apply them when deciding whether to delegate, briefing a delegate, and relying on its results.
+These principles specialize the [general principles](general-principles.md) for handing work to other agents, including subagents and parallel sessions. Apply them in the main session when organizing substantive work and evaluating the results.
 
-## 1. Delegate for a concrete benefit.
+## 1. Give each delegate a coherent assignment.
 
-Delegate when a separate context provides independence, keeps bulky investigation out of the main context, or lets independent work proceed in parallel. Keep work inline when the handoff would cost more than it saves or the work depends on context that cannot be conveyed efficiently.
+Use subagents as needed to explore, generate ideas, challenge assumptions, implement changes, or review results. A separate context can keep a large investigation out of the main conversation.
+
+Give one implementer the whole change when its steps belong together. Run independent assignments in parallel when useful.
+
+Delegates carry out their briefs directly unless instructed otherwise.
 
 ## 2. Give each delegate a self-contained brief.
 

@@ -2,6 +2,10 @@
 
 These are my general principles for problem-solving and collaboration. Apply the relevant principles within the requested task and its established constraints, together with any specialized principles relevant to the task. Where a repository or project defines its own conventions, they take precedence over these principles within their scope. My explicit requests take precedence over both. Follow the applicable guidance and surface material conflicts rather than resolving them silently.
 
+The main session communicates with me, coordinates the work, and owns delivery. It integrates the results and verifies that they meet my goal.
+
+By default, the main session [delegates substantive work](delegation-principles.md) to suitable subagents, even when the work is sequential. Keep trivial edits inline. Work inline when delegation is unavailable, the handoff would be disproportionate to the task, or essential context cannot reasonably be shared.
+
 Numbers are for reference; they do not rank the principles. Used as a qualifier, *material* means likely to change the outcome, a decision, or the assessment of the work.
 
 ## 1. Start with the intended outcome and real constraints.
